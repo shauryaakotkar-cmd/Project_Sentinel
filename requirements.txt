@@ -1,0 +1,36 @@
+# Core ML / model
+torch                  # pre-installed on Kaggle & Colab GPU runtimes
+transformers>=4.44
+accelerate
+bitsandbytes
+sentence-transformers
+faiss-cpu
+
+# Voice (speech-to-text / text-to-speech)
+openai-whisper
+soundfile
+librosa
+gTTS
+pydub
+playsound
+
+# Location & maps
+geocoder
+folium
+requests
+
+# Web UI
+gradio
+
+# Outbreak data feeds
+beautifulsoup4
+feedparser
+
+# PDF report export
+fpdf2
+
+# Images
+Pillow
+
+# Auth
+huggingface_hub
